@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="google-site-verification" content="tiPtYS74WmwEd0afdQZWMRmmr_y2LprEhfbd2CI7HWs" />
+  <title>اسکنر آی پی تمیز کلادفلر برای اندروید بدون ترموکس (Termux) — آپدیت ۱۴۰۵ | MMA VPN</title>
+  <meta name="description" content="آموزش پیدا کردن آی پی تمیز و سالم کلادفلر (کلودفلر) برای همراه اول، ایرانسل و مخابرات در اندروید بدون نیاز به Termux و روت — با اسکنر دو مرحله‌ای رایگان داخل MMA VPN." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#060608" />
+  <link rel="canonical" href="https://official-mma.github.io/cloudflare-clean-ip-scanner-android/" />
+  <link rel="alternate" hreflang="fa" href="https://official-mma.github.io/cloudflare-clean-ip-scanner-android/" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../assets/favicon.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:site_name" content="MMA VPN" />
+  <meta property="og:url" content="https://official-mma.github.io/cloudflare-clean-ip-scanner-android/" />
+  <meta property="og:title" content="اسکنر آی پی تمیز کلادفلر برای اندروید بدون ترموکس (Termux) — آپدیت ۱۴۰۵ | MMA VPN" />
+  <meta property="og:description" content="آموزش پیدا کردن آی پی تمیز و سالم کلادفلر (کلودفلر) برای همراه اول، ایرانسل و مخابرات در اندروید بدون نیاز به Termux و روت — با اسکنر دو مرحله‌ای رایگان داخل MMA VPN." />
+  <meta property="og:image" content="https://official-mma.github.io/assets/og-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://official-mma.github.io/assets/og-banner.jpg" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MMA VPN",
+          "item": "https://official-mma.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "🔍 اسکنر کلادفلر بدون ترموکس",
+          "item": "https://official-mma.github.io/cloudflare-clean-ip-scanner-android/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "اسکنر آی پی تمیز کلادفلر (کلودفلر) برای اندروید بدون نیاز به ترموکس (Termux)",
+      "description": "آموزش پیدا کردن آی پی تمیز و سالم کلادفلر (کلودفلر) برای همراه اول، ایرانسل و مخابرات در اندروید بدون نیاز به Termux و روت — با اسکنر دو مرحله‌ای رایگان داخل MMA VPN.",
+      "inLanguage": "fa-IR",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://official-mma.github.io/cloudflare-clean-ip-scanner-android/",
+      "image": "https://official-mma.github.io/assets/og-banner.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "MMA VPN",
+        "url": "https://official-mma.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MMA VPN",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://official-mma.github.io/assets/favicon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "نحوه پیدا کردن آی پی تمیز کلادفلر در اندروید بدون ترموکس",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "نصب و باز کردن MMA VPN",
+          "text": "نسخهٔ مناسب گوشی خود را دانلود و نصب کنید و از نوار پایین وارد تب «ابزارها» شوید."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "اجرای اسکنر آی پی تمیز کلادفلر",
+          "text": "روی کاشی «اسکنر کلادفلر» بزنید و دکمهٔ شروع اسکن را لمس کنید تا رنج‌های منتخب IPv4 و IPv6 روی سیم‌کارت یا وای‌فای شما تست شوند."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "تزریق خودکار روی کانفیگ یا تونل",
+          "text": "کم‌پینگ‌ترین آی‌پی پیداشده را با یک لمس کپی کنید یا مستقیم روی کانفیگ VLESS / VMess / WARP خود اعمال نمایید."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "بهترین آی پی تمیز کلادفلر برای همراه اول و ایرانسل در سال ۱۴۰۵ چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آی‌پی‌های تمیز کلادفلر بسته به شهر و دکل مخابراتی هر چند ساعت تغییر می‌کنند؛ به همین دلیل به‌جای استفاده از لیست‌های عمومی سوخته، اسکنر داخلی MMA VPN در چند ثانیه آی‌پی بازِ مخصوص خط و منطقهٔ خودتان را پیدا می‌کند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا اسکنر کلادفلر MMA VPN برای کانفیگ‌های VLESS و تروجان هم کار می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله؛ هر کانفیگ VLESS، VMess یا Trojan که پشت CDN کلادفلر باشد با جایگزینی آی‌پی تمیز پیداشده سرعت و پایداری چندبرابری پیدا می‌کند."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="../assets/fonts/vazirmatn.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="article-wrap">
+    <header class="top-header" style="margin-bottom: 14px;">
+      <a class="brand-mark-wrap" href="../" title="MMA VPN">
+        <img src="../assets/icons/ic_mma_logo.svg" alt="MMA VPN" width="34" height="34" />
+      </a>
+      <div class="brand-titles">
+        <div class="brand-name-row">
+          <a href="../" style="text-decoration:none;"><span class="brand-name">MMA VPN</span></a>
+          <span class="version-chip">v1.6.2</span>
+        </div>
+        <div class="brand-sub">ام ام ای وی پی ان · جعبه ابزار رایگان و بدون تبلیغ اندروید</div>
+      </div>
+      <div class="header-actions">
+        <a class="round-glass tg-btn" href="https://t.me/official_mma" target="_blank" rel="noopener" title="@official_mma">
+          <img src="../assets/icons/ic_telegram.svg" alt="Telegram" width="18" height="18" />
+        </a>
+        <a class="header-dl-pill" href="../#download-card" style="text-decoration:none;">
+          <span>📥 دانلود اپ</span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="breadcrumb-nav" aria-label="مسیر صفحه">
+      <a href="../">🏠 صفحهٔ اصلی MMA VPN</a>
+      <span>←</span>
+      <span>🔍 اسکنر کلادفلر بدون ترموکس</span>
+    </nav>
+
+    <main>
+      <article class="gold-glass sheen article-hero">
+        <div class="store-badges-row">
+          <span class="mini-badge green">🔍 اسکنر کلادفلر بدون ترموکس</span>
+          <span class="mini-badge">🛡️ ۱۰۰٪ رایگان و بدون تبلیغ</span>
+          <span class="mini-badge">📅 راهنمای عملی ۱۴۰۵</span>
+        </div>
+        <h1>اسکنر آی پی تمیز کلادفلر (کلودفلر) برای اندروید بدون نیاز به ترموکس (Termux)</h1>
+        <p class="article-lead">دیگر نیازی به نصب Termux، وارد کردن دستورات طولانی لینوکس یا تست دستی آی‌پی‌های سوخته نیست! اپلیکیشن رایگان و بدون تبلیغ <b>MMA VPN (ام ام ای وی پی ان)</b> دارای یک <b>اسکنر دو مرحله‌ای آی پی تمیز کلادفلر</b> است که روی اینترنت فعلی شما (همراه اول، ایرانسل، رایتل یا مخابرات) تست واقعی TLS و HTTP می‌گیرد و بهترین آی‌پی را خودکار وارد کانفیگ V2Ray، وارپ یا MASQUE شما می‌کند.</p>
+
+        <a class="primary-gold-btn" href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-arm64-v8a-release.apk">
+          <div>
+            <div>📥 دانلود مستقیم MMA VPN برای اندروید (نسخهٔ ۱.۶.۲)</div>
+            <span class="primary-btn-sub">پیشنهادی ۶۴ بیتی (arm64-v8a) · ۶۶+ وی‌پی‌ان و ابزار شبکه بدون تبلیغ</span>
+          </div>
+        </a>
+
+        <div class="abi-grid" style="margin-top: 12px;">
+          <a class="abi-card recommended" href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-arm64-v8a-release.apk">
+            <span class="abi-card-title">🏎 گوشی‌های جدید و میان‌رده</span>
+            <span class="abi-card-sub">arm64-v8a · ۶۴ بیتی</span>
+            <span class="abi-card-size">163 MB</span>
+          </a>
+          <a class="abi-card" href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-armeabi-v7a-release.apk">
+            <span class="abi-card-title">📟 گوشی‌های قدیمی‌تر</span>
+            <span class="abi-card-sub">armeabi-v7a · ۳۲ بیتی</span>
+            <span class="abi-card-size">141 MB</span>
+          </a>
+          <a class="abi-card" href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-universal-release.apk">
+            <span class="abi-card-title">🧩 نسخهٔ همه‌کاره</span>
+            <span class="abi-card-sub">Universal · تمام گوشی‌ها</span>
+            <span class="abi-card-size">275 MB</span>
+          </a>
+        </div>
+      </article>
+
+      <section class="gold-glass article-section">
+        <h2>آموزش گام‌به‌گام: نحوه پیدا کردن آی پی تمیز کلادفلر در اندروید بدون ترموکس</h2>
+          <div class="gold-glass guide-card" style="margin-bottom:10px;"><div class="guide-card-head"><span class="guide-step-badge">1</span><h3>نصب و باز کردن MMA VPN</h3></div><p>نسخهٔ مناسب گوشی خود را دانلود و نصب کنید و از نوار پایین وارد تب «ابزارها» شوید.</p></div>
+          <div class="gold-glass guide-card" style="margin-bottom:10px;"><div class="guide-card-head"><span class="guide-step-badge">2</span><h3>اجرای اسکنر آی پی تمیز کلادفلر</h3></div><p>روی کاشی «اسکنر کلادفلر» بزنید و دکمهٔ شروع اسکن را لمس کنید تا رنج‌های منتخب IPv4 و IPv6 روی سیم‌کارت یا وای‌فای شما تست شوند.</p></div>
+          <div class="gold-glass guide-card" style="margin-bottom:10px;"><div class="guide-card-head"><span class="guide-step-badge">3</span><h3>تزریق خودکار روی کانفیگ یا تونل</h3></div><p>کم‌پینگ‌ترین آی‌پی پیداشده را با یک لمس کپی کنید یا مستقیم روی کانفیگ VLESS / VMess / WARP خود اعمال نمایید.</p></div>
+      </section>
+
+      <section class="gold-glass article-section">
+        <h2>مقایسه اسکنر داخلی MMA VPN با اسکنرهای Termux و ویندوز</h2>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr><th>ویژگی</th><th>اسکنر داخلی MMA VPN</th><th>اسکنرهای Termux قدیمی</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>نیاز به کدنویسی و دستورات لینوکس</td><td><b>ندارد (رابط گرافیکی تک‌لمسی)</b></td><td>دارد (نصب پکیج و دستورات دستی)</td></tr>
+              <tr><td>دقت تست روی فایروال اپراتور</td><td><b>تست دو مرحله‌ای (TCP + هندشیک واقعی TLS/HTTP)</b></td><td>اغلب فقط پینگ کاذب TCP</td></tr>
+              <tr><td>تزریق مستقیم روی کانفیگ V2Ray و وارپ</td><td><b>خودکار داخل همان برنامه</b></td><td>نیازمند کپی و ویرایش دستی</td></tr>
+              <tr><td>تشخیص اختلال شبکه (دکتر کلادفلر)</td><td><b>دارد (تشخیص دقیق نقطهٔ فیلترینگ)</b></td><td>ندارد</td></tr>
+              <tr><td>تبلیغات یا هزینه</td><td><b>۱۰۰٪ رایگان و بدون تبلیغ</b></td><td>رایگان ولی پیچیده</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="gold-glass article-section">
+        <h2>ابزار مکمل: «دکتر کلادفلر» برای وقتی هیچ آی‌پی تمیزی جواب نمی‌دهد!</h2>
+        <p>گاهی اوقات مشکل از آی‌پی نیست، بلکه اپراتور اندازهٔ بسته (MTU)، هدر SNI یا پورت UDP را محدود کرده است. ابزار اختصاصی <b>«دکتر کلادفلر»</b> داخل MMA VPN ده‌ها روش دور زدن (از جمله برش TLS، فرگمنت، ECH و تونل HTTP/3 MASQUE) را روی خط شما آزمایش می‌کند و دقیقاً می‌گوید کدام تنظیم روی اینترنت فعلی‌تان باز است.</p>
+      </section>
+
+      <section style="margin-top: 18px;">
+        <div class="section-label-row"><span class="section-label">❓ سوالات پرتکرار کاربران</span></div>
+        <details class="gold-glass" style="padding:14px 16px; margin-bottom:10px; border-radius:14px;"><summary style="cursor:pointer; font-weight:700; color:#F5D06B;">بهترین آی پی تمیز کلادفلر برای همراه اول و ایرانسل در سال ۱۴۰۵ چیست؟</summary><p style="margin-top:10px; line-height:1.85; color:#D8D8E0;">آی‌پی‌های تمیز کلادفلر بسته به شهر و دکل مخابراتی هر چند ساعت تغییر می‌کنند؛ به همین دلیل به‌جای استفاده از لیست‌های عمومی سوخته، اسکنر داخلی MMA VPN در چند ثانیه آی‌پی بازِ مخصوص خط و منطقهٔ خودتان را پیدا می‌کند.</p></details>
+        <details class="gold-glass" style="padding:14px 16px; margin-bottom:10px; border-radius:14px;"><summary style="cursor:pointer; font-weight:700; color:#F5D06B;">آیا اسکنر کلادفلر MMA VPN برای کانفیگ‌های VLESS و تروجان هم کار می‌کند؟</summary><p style="margin-top:10px; line-height:1.85; color:#D8D8E0;">بله؛ هر کانفیگ VLESS، VMess یا Trojan که پشت CDN کلادفلر باشد با جایگزینی آی‌پی تمیز پیداشده سرعت و پایداری چندبرابری پیدا می‌کند.</p></details>
+      </section>
+
+      <section style="margin-top: 22px;">
+        <div class="section-label-row"><span class="section-label">🧭 سایر راهنماهای کاربردی MMA VPN</span></div>
+        <div class="topic-hub-grid">
+          <a class="topic-card" href="../fix-warp-1111-not-connecting-iran/"><span class="topic-card-badge">☁️ حل قطعی وارپ ۱.۱.۱.۱</span><span class="topic-card-title">حل قطعی مشکل وصل نشدن وارپ (1.1.1.1) در همراه اول، ایرانسل و مخابرات...</span><span class="topic-card-desc">چرا برنامه 1.1.1.1 کلادفلر روی همراه اول و ایرانسل در حالت Connecting می‌ماند؟ آموزش رفع قطعی وارپ با پروتکل ج...</span></a>
+          <a class="topic-card" href="../every-proxy-alternative-ps5-pc/"><span class="topic-card-badge">💻 جایگزین Every Proxy</span><span class="topic-card-title">بهترین جایگزین Every Proxy برای اشتراک بدون قطعی فیلتر شکن گوشی با ل...</span><span class="topic-card-desc">خسته از قطع شدن ناگهانی Every Proxy در اندروید؟ آموزش اشتراک فیلتر شکن و تحریم شکن گوشی با ویندوز، مک، PS5، ای...</span></a>
+          <a class="topic-card" href="../unblock-chatgpt-gemini-iran-android/"><span class="topic-card-badge">🤖 رفع تحریم ChatGPT و جمنای</span><span class="topic-card-title">رفع تحریم جمنای (Google Gemini)، ChatGPT و کلود (Claude) در اندروید ...</span><span class="topic-card-desc">حل ارور Unsupported Country و مسدودی اکانت در ChatGPT، گوگل جمنای (Gemini)، کلود (Claude) و کوپایلت در ایران ب...</span></a>
+          <a class="topic-card" href="../fix-call-of-duty-clash-login-error/"><span class="topic-card-badge">🎮 رفع ارور کالاف و کلش</span><span class="topic-card-title">رفع ارور لاگین کالاف دیوتی موبایل، کلش رویال و برول استارز روی همراه...</span><span class="topic-card-desc">حل مشکل ورود و گیر کردن روی Loading در کالاف دیوتی موبایل (Call of Duty)، کلش رویال، کلش آف کلنز، برول استارز ...</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-links-row" aria-label="صفحات مهم سایت">
+        <a href="../">صفحهٔ اصلی و دانلود</a> ·
+        <a href="../free-vpn-android/">🆓 فیلتر شکن بدون تبلیغ</a> ·
+        <a href="../free-v2ray-config-iran/">⚡️ کانفیگ رایگان V2Ray</a> ·
+        <a href="../cloudflare-clean-ip-scanner-android/">🔍 اسکنر کلادفلر بدون ترموکس</a> ·
+        <a href="../fix-warp-1111-not-connecting-iran/">☁️ حل مشکل وارپ ۱.۱.۱.۱</a> ·
+        <a href="../every-proxy-alternative-ps5-pc/">💻 جایگزین Every Proxy</a> ·
+        <a href="../unblock-chatgpt-gemini-iran-android/">🤖 رفع تحریم ChatGPT و جمنای</a> ·
+        <a href="../fix-call-of-duty-clash-login-error/">🎮 رفع ارور کالاف و کلش</a> ·
+        <a href="../gaming-dns-iran/">🎯 تحریم شکن گیم</a> ·
+        <a href="../telegram-proxy-cloudflare/">✈️ پروکسی تلگرام</a> ·
+        <a href="../share-vpn-hotspot-ps5-pc/">📡 اشتراک VPN با لپ‌تاپ</a> ·
+        <a href="../cloudflare-warp-v2ray-panel/">🛠️ ساخت پنل کلادفلر</a>
+      </nav>
+      <div>🛡️ <b>MMA VPN (ام ام ای وی پی ان)</b> — جعبهٔ ابزار رایگان و بدون تبلیغ گذر از فیلترینگ و تحریم · <a href="https://t.me/official_mma" target="_blank" rel="noopener">@official_mma</a></div>
+    </footer>
+  </div>
+</body>
+</html>

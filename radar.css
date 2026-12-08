@@ -1,0 +1,564 @@
+/* ==========================================================================
+   MMA VPN — Live Iran Connectivity & 46-Service Gaming/Dev/Social Radar
+   Luxury Gold-Night Telemetry Cockpit Styles
+   ========================================================================== */
+
+.nav-item {
+  position: relative;
+}
+.nav-radar-dot {
+  position: absolute;
+  top: 4px;
+  right: 14px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 8px #10B981;
+  animation: radarPulseDot 1.8s infinite ease-in-out;
+}
+@keyframes radarPulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.55; }
+}
+
+/* Home Teaser Banner leading to Radar Tab */
+.radar-home-teaser {
+  margin-top: 16px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  border: 1px solid rgba(246, 213, 122, 0.38) !important;
+  background: radial-gradient(120% 140% at 100% 0%, rgba(16, 185, 129, 0.14) 0%, rgba(212, 175, 55, 0.10) 48%, rgba(12, 12, 18, 0.92) 100%) !important;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.radar-home-teaser:hover {
+  transform: translateY(-2px);
+  border-color: rgba(246, 213, 122, 0.75) !important;
+}
+.radar-teaser-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.radar-beacon-orb {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 30%, rgba(16, 185, 129, 0.35), rgba(16, 185, 129, 0.08));
+  border: 1px solid rgba(16, 185, 129, 0.5);
+  box-shadow: 0 0 18px rgba(16, 185, 129, 0.25);
+  font-size: 21px;
+}
+.radar-teaser-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #FCE6A6;
+}
+.radar-teaser-sub {
+  font-size: 11.8px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 3px;
+  line-height: 1.55;
+}
+.radar-teaser-cta {
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #F6D57A 0%, #CFA032 100%);
+  color: #141004;
+  font-size: 11.8px;
+  font-weight: 900;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Dedicated Radar Cockpit Page ── */
+.radar-hero-banner {
+  padding: 20px 18px 18px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.32);
+}
+.radar-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.radar-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11.8px;
+  font-weight: 800;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  color: #6EE7B7;
+}
+.radar-live-pill.warn {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.48);
+  color: #FCD34D;
+}
+.radar-live-pill.crit {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: rgba(239, 68, 68, 0.5);
+  color: #FCA5A5;
+}
+.radar-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+  animation: radarPulseDot 1.6s infinite;
+}
+
+.radar-range-switch {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 3px;
+}
+.radar-range-btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.68);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.radar-range-btn.active {
+  background: linear-gradient(180deg, #F6D57A, #CFA032);
+  color: #161104;
+  font-weight: 900;
+}
+
+.radar-chart-title {
+  margin: 14px 0 4px;
+  font-size: 17px;
+  font-weight: 900;
+  color: #FFF4D2;
+}
+.radar-chart-sub {
+  margin: 0;
+  font-size: 12.2px;
+  color: rgba(255, 255, 255, 0.66);
+  line-height: 1.65;
+}
+
+/* Operator Selector Pills */
+.radar-asn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+.radar-asn-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: rgba(14, 14, 22, 0.78);
+  color: #E2E2EC;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.radar-asn-pill .swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.radar-asn-pill.active {
+  border-color: rgba(246, 213, 122, 0.7);
+  background: rgba(212, 175, 55, 0.16);
+  color: #FFF4D2;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.18);
+}
+
+/* Interactive Waveform Canvas Container */
+.radar-canvas-wrap {
+  position: relative;
+  margin-top: 14px;
+  height: 225px;
+  border-radius: 16px;
+  background: radial-gradient(100% 100% at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(6, 6, 10, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+  touch-action: pan-y;
+}
+#iran-radar-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.radar-chart-tooltip {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  pointer-events: none;
+  padding: 8px 11px;
+  border-radius: 11px;
+  background: rgba(10, 10, 16, 0.92);
+  border: 1px solid rgba(246, 213, 122, 0.45);
+  backdrop-filter: blur(10px);
+  font-size: 11.3px;
+  line-height: 1.6;
+  color: #F5F5FA;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  z-index: 4;
+}
+.radar-chart-tooltip.show {
+  opacity: 1;
+}
+
+.radar-national-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+@media (max-width: 560px) {
+  .radar-national-kpis { grid-template-columns: 1fr; }
+}
+.radar-kpi-pill {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.6px;
+  color: #D8D8E4;
+}
+.radar-kpi-pill b {
+  color: #F6D57A;
+  font-weight: 900;
+}
+
+/* ── Module B: Speedometer Gauge + Jitter + Viral Story Export ── */
+.radar-cockpit-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+@media (min-width: 720px) {
+  .radar-cockpit-grid {
+    grid-template-columns: 270px 1fr;
+  }
+}
+.gauge-box {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.gauge-canvas-wrap {
+  position: relative;
+  width: 200px;
+  height: 145px;
+}
+#health-gauge-canvas {
+  width: 200px;
+  height: 145px;
+  display: block;
+}
+.gauge-score-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 10px;
+  pointer-events: none;
+}
+.gauge-score-num {
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1;
+  color: #FFF4D2;
+  text-shadow: 0 0 18px rgba(246, 213, 122, 0.45);
+}
+.gauge-score-lbl {
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.64);
+  margin-top: 4px;
+}
+.gauge-verdict-chip {
+  margin-top: 8px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 11.3px;
+  font-weight: 800;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: #F6D57A;
+}
+
+.telemetry-panel {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.telemetry-isp-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 13px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  font-size: 12.2px;
+}
+.telemetry-stats-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+@media (min-width: 520px) {
+  .telemetry-stats-row { grid-template-columns: repeat(4, 1fr); }
+}
+.t-stat-box {
+  padding: 10px 11px;
+  border-radius: 13px;
+  background: rgba(10, 10, 16, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.t-stat-val {
+  font-size: 17px;
+  font-weight: 900;
+  color: #FFF4D2;
+}
+.t-stat-lbl {
+  font-size: 10.8px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 3px;
+}
+
+.scan-progress-wrap {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+  display: none;
+}
+.scan-progress-wrap.active { display: block; }
+.scan-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #10B981, #F6D57A);
+  transition: width 0.2s ease;
+}
+
+.radar-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.btn-radar-scan {
+  flex: 1 1 210px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(246, 213, 122, 0.7);
+  background: linear-gradient(180deg, #FAE098 0%, #CFA032 100%);
+  color: #161104;
+  font-family: inherit;
+  font-size: 13.2px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(212, 175, 55, 0.26);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn-radar-scan:hover { transform: translateY(-1px); }
+.btn-radar-scan:disabled { opacity: 0.65; cursor: wait; }
+
+.btn-radar-story {
+  flex: 1 1 200px;
+  padding: 12px 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(16, 185, 129, 0.48);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(212, 175, 55, 0.12) 100%);
+  color: #A7F3D0;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.btn-radar-story:hover {
+  transform: translateY(-1px);
+  border-color: rgba(16, 185, 129, 0.85);
+}
+
+/* ── Module C: 46-Service Filter Bar + Matrix Grid ── */
+.matrix-controls-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+}
+.matrix-tabs-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.matrix-tab-btn {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #DDDDE8;
+  font-family: inherit;
+  font-size: 11.8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.matrix-tab-btn.active {
+  background: linear-gradient(180deg, #F6D57A, #CFA032);
+  color: #161104;
+  border-color: transparent;
+  font-weight: 900;
+}
+.matrix-search-input {
+  width: 100%;
+  margin-top: 11px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  background: rgba(8, 8, 12, 0.85);
+  color: #F5F5FA;
+  font-family: inherit;
+  font-size: 12.5px;
+  outline: none;
+}
+.matrix-search-input:focus {
+  border-color: rgba(246, 213, 122, 0.7);
+}
+
+.matrix-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 13px;
+}
+@media (min-width: 600px) {
+  .matrix-cards-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 940px) {
+  .matrix-cards-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.svc-card {
+  padding: 13px 14px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(22, 22, 30, 0.88) 0%, rgba(12, 12, 18, 0.94) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.svc-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(212, 175, 55, 0.36);
+}
+.svc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+}
+.svc-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.svc-badge-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  font-weight: 900;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.28);
+}
+.svc-titles {
+  min-width: 0;
+}
+.svc-name {
+  font-size: 13px;
+  font-weight: 800;
+  color: #F6F6FC;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.svc-sub {
+  font-size: 10.7px;
+  color: rgba(255, 255, 255, 0.54);
+}
+
+.svc-pill {
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 10.8px;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.svc-pill.idle { background: rgba(255, 255, 255, 0.07); color: #A6A6B8; }
+.svc-pill.testing { background: rgba(246, 213, 122, 0.18); color: #F6D57A; }
+.svc-pill.ok { background: rgba(16, 185, 129, 0.18); border: 1px solid rgba(16, 185, 129, 0.4); color: #6EE7B7; }
+.svc-pill.sanction { background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(245, 158, 11, 0.42); color: #FCD34D; }
+.svc-pill.blocked { background: rgba(239, 68, 68, 0.18); border: 1px solid rgba(239, 68, 68, 0.42); color: #FCA5A5; }
+
+.svc-rx-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 10px;
+  background: rgba(212, 175, 55, 0.075);
+  border: 1px dashed rgba(212, 175, 55, 0.26);
+  font-size: 11px;
+  color: #EAD8A4;
+  cursor: pointer;
+}
+.svc-rx-row:hover {
+  background: rgba(212, 175, 55, 0.15);
+}

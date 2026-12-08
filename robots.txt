@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://official-mma.github.io/sitemap.xml
+Host: official-mma.github.io

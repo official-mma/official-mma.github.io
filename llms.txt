@@ -1,0 +1,24 @@
+# MMA VPN — جعبهٔ ابزار یکپارچه، رایگان و بدون تبلیغ گذر از فیلترینگ و تحریم اندروید
+
+> MMA VPN یک اپلیکیشن رایگان، متن‌باز و ۱۰۰٪ بدون تبلیغ برای اندروید است که بیش از ۶۶ موتور وی‌پی‌ان، تونل‌های کلودفلر، هستهٔ Xray 26، پنل ابری شخصی و ابزارهای تحریم‌شکن گیم را یک‌جا ارائه می‌دهد.
+
+## لینک‌های رسمی
+- وب‌سایت رسمی و دانلود مستقیم: https://official-mma.github.io/
+- کانال رسمی تلگرام (دانلود فایل APK + پروکسی روزانه تلگرام): https://t.me/official_mma
+- دانلود نسخهٔ ۶۴ بیتی (پیشنهادی برای گوشی‌های جدید - arm64-v8a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-arm64-v8a-release.apk
+- دانلود نسخهٔ ۳۲ بیتی (گوشی‌های قدیمی‌تر - armeabi-v7a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-armeabi-v7a-release.apk
+- دانلود نسخهٔ همه‌کاره (Universal): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-universal-release.apk
+
+## راهنماهای تخصصی
+- [دانلود فیلترشکن قوی، رایگان و بدون تبلیغ اندروید](https://official-mma.github.io/free-vpn-android/)
+- [تحریم‌شکن گیم اندروید بدون افزایش پینگ](https://official-mma.github.io/gaming-dns-iran/)
+- [پروکسی تلگرام پرسرعت و ساخت وب‌پروکسی شخصی کلودفلر](https://official-mma.github.io/telegram-proxy-cloudflare/)
+- [اشتراک فیلترشکن گوشی با لپ‌تاپ، کامپیوتر، تلویزیون و PS5 بدون روت](https://official-mma.github.io/share-vpn-hotspot-ps5-pc/)
+- [ساخت پنل ابری رایگان V2Ray روی کلودفلر ورکر + MASQUE و Xray 26](https://official-mma.github.io/cloudflare-warp-v2ray-panel/)
+- [کانفیگ رایگان V2Ray و لینک ساب ۱۴۰۵ + جایگزین v2rayNG و هیدیفای](https://official-mma.github.io/free-v2ray-config-iran/)
+- [اسکنر آی پی تمیز کلادفلر (کلودفلر) برای اندروید بدون نیاز به ترموکس (Termux)](https://official-mma.github.io/cloudflare-clean-ip-scanner-android/)
+- [حل قطعی مشکل وصل نشدن وارپ (1.1.1.1) در همراه اول، ایرانسل و مخابرات (۱۴۰۵)](https://official-mma.github.io/fix-warp-1111-not-connecting-iran/)
+- [بهترین جایگزین Every Proxy برای اشتراک بدون قطعی فیلتر شکن گوشی با لپ‌تاپ، PS5 و تلویزیون](https://official-mma.github.io/every-proxy-alternative-ps5-pc/)
+- [رفع تحریم جمنای (Google Gemini)، ChatGPT و کلود (Claude) در اندروید بدون قطعی و ارور منطقه](https://official-mma.github.io/unblock-chatgpt-gemini-iran-android/)
+- [رفع ارور لاگین کالاف دیوتی موبایل، کلش رویال و برول استارز روی همراه اول و ایرانسل بدون افزایش پینگ](https://official-mma.github.io/fix-call-of-duty-clash-login-error/)
+- [رادار زنده وضعیت اینترنت ایران و تست پینگ ۴۶ بازی و سرویس جهانی](https://official-mma.github.io/radar/)

@@ -1,0 +1,16 @@
+{
+  "name": "MMA VPN — شب طلایی",
+  "short_name": "MMA VPN",
+  "description": "جعبهٔ ابزار یکپارچه، رایگان و بدون تبلیغ گذر از فیلترینگ و تحریم برای اندروید",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060608",
+  "theme_color": "#060608",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
