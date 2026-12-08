@@ -613,6 +613,9 @@
       b.classList.toggle("active", b.getAttribute("data-nav-tab") === tabName);
     });
     window.scrollTo({ top: 0, behavior: "smooth" });
+    if (tabName === "radar") {
+      requestAnimationFrame(() => window.dispatchEvent(new Event("resize")));
+    }
   }
 
   function openAppModal(app) {

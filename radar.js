@@ -112,10 +112,26 @@
     });
 
     if (!radarCache[range]) {
-      try {
-        const r = await fetch(`data/radar-${range}.json?t=${Math.floor(Date.now()/300000)}`);
-        if (r.ok) radarCache[range] = await r.json();
-      } catch (_) {}
+      const bust = Math.floor(Date.now() / 180000);
+      const candidates = [
+        `data/radar-${range}.json?t=${bust}`,
+        `https://official-mma.github.io/data/radar-${range}.json?t=${bust}`,
+        `https://mmavpn.pages.dev/dl/radar-iran.json?range=${range}&t=${bust}`,
+      ];
+      for (const u of candidates) {
+        try {
+          const r = await fetch(u, { cache: "no-store" });
+          if (r.ok) {
+            const j = await r.json();
+            if (j && j.ok && j.series && (j.series.ir || j.series.iran)) {
+              if (!j.series.ir && j.series.iran) j.series.ir = j.series.iran;
+              if (!j.series.mtn && j.series.irancell) j.series.mtn = j.series.irancell;
+              radarCache[range] = j;
+              break;
+            }
+          }
+        } catch (_) {}
+      }
     }
 
     const data = radarCache[range];
@@ -284,7 +300,7 @@
         const lines = [`<div style="color:#F6D57A;font-weight:800;">🕒 ${tStr} (تهران)</div>`];
         keysToDraw.forEach((k) => {
           const s = data.series[k];
-          const v = s && s.values[hoverIdx] !== undefined ? s.values[hoverIdx] : "-";
+          const v = s && s.values[hoverIdx] !== undefined ? toPct(s.values[hoverIdx]) : "-";
           lines.push(`<div><span style="color:${SERIES_META[k].color}">●</span> ${SERIES_META[k].label}: <b>${v}%</b> از اوج ترافیک</div>`);
         });
         tip.innerHTML = lines.join("");
@@ -776,39 +792,57 @@
     const storyBtn = document.getElementById("btn-radar-story");
     if (storyBtn) storyBtn.addEventListener("click", generateAndShareStoryCard);
 
-    // Re-draw chart cleanly whenever Radar tab opens or window resizes
+    // Re-draw chart cleanly whenever Radar tab opens, layout changes, or window resizes
     const radarNavBtn = document.querySelector('[data-nav-tab="radar"]');
     if (radarNavBtn) {
       radarNavBtn.addEventListener("click", () => {
+        requestAnimationFrame(() => {
+          drawIranChart();
+          drawHealthGauge(gaugeAnimScore);
+        });
         setTimeout(() => {
           drawIranChart();
           drawHealthGauge(gaugeAnimScore);
-        }, 50);
+        }, 80);
       });
+    }
+    if (typeof ResizeObserver !== "undefined" && chartCanvas && chartCanvas.parentElement) {
+      const ro = new ResizeObserver(() => {
+        drawIranChart();
+        drawHealthGauge(gaugeAnimScore);
+      });
+      ro.observe(chartCanvas.parentElement);
     }
     window.addEventListener("resize", () => {
       drawIranChart();
       drawHealthGauge(gaugeAnimScore);
     });
 
+    // Support direct ?tab=radar or #radar deep links IMMEDIATELY (never blocked behind network fetches!)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("tab") === "radar" || window.location.hash === "#radar" || window.RADAR_DEFAULT_OPEN) {
+      if (radarNavBtn) radarNavBtn.click();
+    }
+
     // Initial render
     drawHealthGauge(0);
     renderServiceMatrix();
     loadIranRadar("1d");
 
-    try {
-      const nr = await fetch("https://get.geojs.io/v1/ip/geo.json", { cache: "no-store" });
-      if (nr.ok) {
-        const g = await nr.json();
-        netInfo = { country: g.country_code || "IR", isp: g.organization_name || g.organization || "", httpProtocol: "HTTP/2" };
-        updateTelemetryBanner();
+    // Non-blocking GeoIP check with 3.5s timeout
+    (async () => {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 3500);
+      try {
+        const nr = await fetch("https://get.geojs.io/v1/ip/geo.json", { cache: "no-store", signal: ctrl.signal });
+        if (nr.ok) {
+          const g = await nr.json();
+          netInfo = { country: g.country_code || "IR", isp: g.organization_name || g.organization || "", httpProtocol: "HTTP/2" };
+          updateTelemetryBanner();
+        }
+      } catch (_) {} finally {
+        clearTimeout(t);
       }
-    } catch (_) {}
-
-    // Support direct ?tab=radar or #radar deep links (including from /radar/ SEO route!)
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("tab") === "radar" || window.location.hash === "#radar" || window.RADAR_DEFAULT_OPEN) {
-      if (radarNavBtn) radarNavBtn.click();
-    }
+    })();
   });
 })();
