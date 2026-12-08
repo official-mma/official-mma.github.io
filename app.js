@@ -2,17 +2,17 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.6.2",
+    version: "v1.6.3",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-arm64-v8a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-arm64-v8a-release.apk",
       sizeMb: "163 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-armeabi-v7a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-armeabi-v7a-release.apk",
       sizeMb: "141 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.2/mma-1.6.2-universal-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-universal-release.apk",
       sizeMb: "275 MB"
     }
   };
@@ -205,6 +205,18 @@
       fa: "MMA Scout", en: "MMA Scout",
       descFa: "رادار هوشمند داخل برنامه! تمام روش‌ها را روی خط فعلی شما واقعاً تست می‌کند و سریع‌ترین گزینه را معرفی می‌کند.",
       descEn: "Smart in-app network radar: probes every built-in engine on your current line and ranks what works fastest." },
+    { id: "live_radar", glyph: "assets/icons/ic_glyph_radar.svg", tint: "#10B981", isNew: true, home: true, group: "tools_connect",
+      fa: "رادار زنده", en: "Live Radar",
+      descFa: "رادار تاکتیکی ۳۶۰ درجه برای پایش لحظه‌ای ۴۶ سرویس، بازی و هوش مصنوعی در دو حالت «خط مستقیم اپراتور» و «از دل تونل فعال» + کارنامهٔ گرافیکی اشتراک‌گذاری!",
+      descEn: "Live 360° tactical radar scanning 46 services, games & AI endpoints on Direct ISP vs Active Tunnel with shareable snapshot cards." },
+    { id: "auto_trigger", glyph: "assets/icons/ic_glyph_autotrigger.svg", tint: "#F59E0B", isNew: true, home: true, group: "tools_connect",
+      fa: "اتصال خودکار", en: "Auto-Trigger",
+      descFa: "اتصال خودکار VPN به‌محض باز کردن برنامه‌های منتخب (بدون Accessibility) + سپر خودکار وای‌فای باز و جعلی (Evil-Twin) + اتصال به روتین‌های سامسونگ و MacroDroid!",
+      descEn: "Per-app automatic VPN trigger (zero Accessibility needed) + Open/Evil-Twin Wi-Fi Guard + Samsung Modes & Routines / MacroDroid / Tasker automation." },
+    { id: "mtr_scope", glyph: "assets/icons/ic_glyph_mtr.svg", tint: "#14B8A6", isNew: true, group: "tools_connect",
+      fa: "MTR و پورت", en: "MTR & Ports",
+      descFa: "ردیاب زندهٔ هاپ‌به‌هاپ مسیر شبکه (MTR بدون روت) با تشخیص دقیق هاپ شروع پکت‌لاس واقعی، CGNAT و ۱۰.۱۰ + اسکنر موازی پورت‌های TCP و تست واقعی IPv6.",
+      descEn: "Live unrooted hop-by-hop MTR route analyzer with true packet-loss isolation, CGNAT/10.10 tagging, parallel TCP port scanner & real IPv6 test." },
     { id: "tgproxy", icon: "assets/icons/ic_app_telegram.svg", group: "tools_connect",
       fa: "پروکسی تلگرام", en: "Telegram Proxy",
       descFa: "ساخت وب‌پروکسی رسمی و اختصاصی تلگرام روی اکانت Cloudflare شما با یک لمس + لیست پروکسی‌های عمومی.",
