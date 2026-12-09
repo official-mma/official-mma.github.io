@@ -699,7 +699,7 @@
     ctx.textAlign = "center";
     ctx.fillStyle = "#FFF4D2";
     ctx.font = "900 32px Vazirmatn, sans-serif";
-    ctx.fillText("🛡 تست رایگان خط + دانلود ۶۶ فیلترشکن بدون تبلیغ در MMA VPN", W / 2, 1778);
+    ctx.fillText("🛡 تست رایگان خط + دانلود ۷۷ فیلترشکن بدون تبلیغ در MMA VPN", W / 2, 1778);
     ctx.fillStyle = "#6EE7B7";
     ctx.font = "900 30px sans-serif";
     ctx.fillText("official-mma.github.io   |   @official_mma", W / 2, 1826);

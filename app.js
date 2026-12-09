@@ -2,56 +2,90 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.6.3",
+    version: "v1.6.4",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-arm64-v8a-release.apk",
-      sizeMb: "163 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk",
+      sizeMb: "167 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-armeabi-v7a-release.apk",
-      sizeMb: "141 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk",
+      sizeMb: "145 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-universal-release.apk",
-      sizeMb: "275 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk",
+      sizeMb: "283 MB"
     }
   };
 
   const APPS = [
+    // v1.6.4 Harsh-Censorship & Blackout Arsenal (8)
+    { id: "xhttp_shield", icon: "assets/icons/ic_app_xhttp_shield.svg", isNew: true, home: true, group: "harsh",
+      fa: "سپر XHTTP", en: "XHTTP Shield",
+      descFa: "رفع قطعی و قفل شدن آپلود پس از ۱۰ پکت روی کلادفلر با چرخش خودکار XMUX، هدرهای واقعی Chrome 155، ECH و لینک نامتقارن.",
+      descEn: "Pre-10-packet XMUX rotation + clean Cloudflare IP + Chrome 155 headers & ECH to defeat active HTTP stream freezing." },
+    { id: "masterdns", icon: "assets/icons/ic_app_masterdns.svg", isNew: true, home: true, group: "harsh",
+      fa: "MasterDNS", en: "MasterDNS",
+      descFa: "تونل اضطراری چندرزولورهٔ بومی (libmasterdns.so) برای انتقال ترافیک از مسیر DNSهای داخلی در شرایط قطع کامل اینترنت بین‌الملل!",
+      descEn: "Native multi-resolver ARQ DNS tunnel (libmasterdns.so) engineered for severe international blackout conditions." },
+    { id: "amnezia_wg2", icon: "assets/icons/ic_app_amnezia_wg2.svg", isNew: true, home: true, group: "harsh",
+      fa: "AmneziaWG 2", en: "AmneziaWG 2.0",
+      descFa: "ثبت خودکار کلودفلر WARP با پکت فریب ۱۲۰۰ بایتی QUIC v1 پیش از هندشیک WireGuard، چرخش پورت UDP و پشتیبانی از لینک awg://.",
+      descEn: "1200-byte RFC 9000 QUIC v1 Initial decoy before WireGuard handshake + UDP port hopping & zero-setup WARP." },
+    { id: "sudoku", icon: "assets/icons/ic_app_sudoku.svg", isNew: true, group: "harsh",
+      fa: "سودوکو PQ", en: "Sudoku PQ",
+      descFa: "استگانوگرافی بایت‌به‌بایت آنتروپی پایین (ASCII / HTTP-Poll) به‌همراه رمزنگاری پسا-کوانتومی X25519MLKEM768 و REALITY.",
+      descEn: "Low-entropy Sudoku byte steganography + hybrid Post-Quantum X25519MLKEM768 REALITY transport." },
+    { id: "ech_revival", icon: "assets/icons/ic_app_ech_revival.svg", isNew: true, group: "harsh",
+      fa: "احیای ECH", en: "ECH Revival",
+      descFa: "دریافت کلید زندهٔ ECH کلادفلر بدون ارسال هیچ نام دامنه‌ای (Zero-SNI) و حل امن DNS-over-QUIC روی پورت ۸۵۳.",
+      descEn: "Zero-SNI IP-SAN live Cloudflare ECH key bootstrap + encrypted DNS-over-QUIC (DoQ) resolver." },
+    { id: "xdns", icon: "assets/icons/ic_app_xdns.svg", isNew: true, group: "harsh",
+      fa: "تونل XDNS", en: "XDNS Tunnel",
+      descFa: "تونل DNS کاملاً توکار داخل هستهٔ Xray 26 روی رکوردهای TXT و AAAA با mKCP بهینه‌شده و چند رزولور موازی.",
+      descEn: "Built-in Xray 26 mKCP + finalmask xdns tunnel over EDNS0 TXT/AAAA records with parallel resolvers." },
+    { id: "trusttunnel", icon: "assets/icons/ic_app_trusttunnel.svg", isNew: true, group: "harsh",
+      fa: "TrustTunnel", en: "TrustTunnel",
+      descFa: "تونل وب کاملاً هم‌شکل ترافیک عادی HTTPS/2 و HTTP/3 با اثرانگشت Chrome 155 و پشتیبانی از لینک‌های tt:// و TOML.",
+      descEn: "Probe-resistant HTTPS/2 & HTTP/3 web tunnel with Chrome 155 uTLS fingerprint, tt:// deep-link & TOML support." },
+    { id: "xdrive", icon: "assets/icons/ic_app_xdrive.svg", isNew: true, group: "harsh",
+      fa: "تونل ابری XDRIVE", en: "XDRIVE Cloud",
+      descFa: "انتقال پنهان سگمنت‌های رمزنگاری‌شدهٔ VLESS روی بستر Google Drive و S3/R2 بدون تماس مستقیم با آی‌پی سرور اصلی.",
+      descEn: "Covert Post-Quantum VLESS tunnel carried over Google Drive & S3/R2 APIs when datacenter IPs are blocked." },
+
     // Free & Browser VPNs (9)
-    { id: "touchvpn", icon: "assets/icons/ic_app_touchvpn.svg", isNew: true, group: "free_vpns",
+    { id: "touchvpn", icon: "assets/icons/ic_app_touchvpn.svg", group: "free_vpns",
       fa: "Touch VPN", en: "Touch VPN",
       descFa: "اتصال رایگان و تک‌کلیکی داخل اپ بدون نیاز به ثبت‌نام یا سرور؛ با انتخاب کشور و تمدید خودکار نشست.",
       descEn: "Zero-setup free 1-tap VPN inside the app with country selection and automatic session renewal." },
-    { id: "urbanvpn", icon: "assets/icons/ic_app_urbanvpn.svg", isNew: true, group: "free_vpns",
+    { id: "urbanvpn", icon: "assets/icons/ic_app_urbanvpn.svg", group: "free_vpns",
       fa: "Urban VPN", en: "Urban VPN",
       descFa: "شبکهٔ رایگان چندکشوره با انتخاب منطقهٔ دلخواه و تمدید خودکار توکن هر ۳۰ دقیقه بدون قطعی.",
       descEn: "Multi-country free network with automatic 30-minute background token rotation." },
-    { id: "oneclickvpn", icon: "assets/icons/ic_app_oneclickvpn.svg", isNew: true, group: "free_vpns",
+    { id: "oneclickvpn", icon: "assets/icons/ic_app_oneclickvpn.svg", group: "free_vpns",
       fa: "1ClickVPN", en: "1ClickVPN",
       descFa: "اتصال سبک و فوری با پایش خودکار مشخصات سرور؛ ایده‌آل برای وب‌گردی سریع روزانه.",
       descEn: "Lightweight instant browser-VPN transport with automatic server credential tracking." },
-    { id: "opera_proxy", icon: "assets/icons/ic_app_opera.svg", isNew: true, group: "free_vpns",
+    { id: "opera_proxy", icon: "assets/icons/ic_app_opera.svg", group: "free_vpns",
       fa: "اپرا VPN", en: "Opera VPN",
       descFa: "پروکسی‌های رسمی شبکهٔ اپرا روی موتور Xray برنامه با امکان انتخاب قاره (اروپا، آمریکا، آسیا).",
       descEn: "Official Opera proxy endpoints carried over MMA's Xray core with continent selection." },
-    { id: "veepn", icon: "assets/icons/ic_app_veepn.svg", isNew: true, group: "free_vpns",
+    { id: "veepn", icon: "assets/icons/ic_app_veepn.svg", group: "free_vpns",
       fa: "VeePN", en: "VeePN",
       descFa: "سرورهای رایگان متنوع VeePN با اتصال تک‌کلیکی و مدیریت خودکار توکن داخل برنامه.",
       descEn: "Free VeePN locations with 1-tap connect and automatic session management." },
-    { id: "hola", icon: "assets/icons/ic_app_hola.svg", isNew: true, group: "free_vpns",
+    { id: "hola", icon: "assets/icons/ic_app_hola.svg", group: "free_vpns",
       fa: "هولا", en: "Hola",
       descFa: "فقط سرورهای دیتاسنتر امن هولا (بدون هیچ‌گونه اشتراک ترافیک P2P از گوشی شما!).",
       descEn: "Hola datacenter-only servers — strictly zero P2P traffic routing through your device." },
-    { id: "hideme", icon: "assets/icons/ic_app_hideme.svg", isNew: true, group: "free_vpns",
+    { id: "hideme", icon: "assets/icons/ic_app_hideme.svg", group: "free_vpns",
       fa: "hide.me", en: "hide.me",
       descFa: "خودِ برنامه با یک لمس بدون نیاز به ایمیل برایتان اکانت رایگان می‌سازد و روی WireGuard/WARP وصل می‌شود!",
       descEn: "1-tap zero-email automatic free account provisioning over WireGuard & WARP." },
-    { id: "vpnbook", icon: "assets/icons/ic_app_vpnbook.svg", isNew: true, group: "free_vpns",
+    { id: "vpnbook", icon: "assets/icons/ic_app_vpnbook.svg", group: "free_vpns",
       fa: "VPNBook", en: "VPNBook",
       descFa: "دریافت کاملاً خودکار رمز روزانه از سایت VPNBook و اتصال روی پورت ۴۴۳ با برش بسته ضد فیلتر.",
       descEn: "Automatically fetches daily rotating VPNBook credentials with TCP 443 packet slicing." },
-    { id: "kumo_public", icon: "assets/icons/ic_app_kumo.svg", isNew: true, group: "free_vpns",
+    { id: "kumo_public", icon: "assets/icons/ic_app_kumo.svg", group: "free_vpns",
       fa: "منابع Kumo", en: "Kumo Public",
       descFa: "مخزن سرورهای عمومی که مرتب به‌روز و پالایش می‌شوند تا همیشه نود سالم در دسترس باشد.",
       descEn: "Continuously refreshed public server pool curated for quick zero-config access." },
@@ -61,7 +95,7 @@
       fa: "سایفون", en: "Psiphon",
       descFa: "موتور اصلی سایفون با ۶ روش عبور مختلف، قابلیت اجرا از دل تونل WARP و بنچمارک خودکار سریع‌ترین کشور.",
       descEn: "Native Psiphon engine with 6 transport modes, optional WARP chaining, and country speed benchmark." },
-    { id: "tor", icon: "assets/icons/ic_app_tor.svg", group: "networks", home: true,
+    { id: "tor", icon: "assets/icons/ic_app_tor.svg", group: "networks",
       fa: "تور", en: "Tor",
       descFa: "شبکهٔ تور با پل‌های Snowflake، obfs4 و Meek به‌همراه قابلیت عبور از دل تونل WARP در شبکه‌های به شدت محدود.",
       descEn: "Native Tor with Snowflake, obfs4, Meek bridges, plus automatic Tor-over-WARP chaining." },
@@ -89,7 +123,7 @@
       fa: "FENIX", en: "FENIX",
       descFa: "اتصال به سرورهای ۳۳ کشور جهان از طریق حساب فایرفاکس/موزیلا.",
       descEn: "Mozilla/Firefox network servers across 33 countries." },
-    { id: "amnezia", icon: "assets/icons/ic_app_amnezia.webp", group: "networks", home: true,
+    { id: "amnezia", icon: "assets/icons/ic_app_amnezia.webp", group: "networks",
       fa: "آمنزیا", en: "AmneziaWG",
       descFa: "سرورهای رایگان WireGuard مخفی‌شده با بسته‌های پوششی ضد DPI + پشتیبانی از فایل‌های .conf شخصی شما.",
       descEn: "DPI-resistant AmneziaWG junk-packet WireGuard & Hysteria2 servers plus custom .conf import." },
@@ -121,11 +155,11 @@
       descEn: "Pick exit country and IP version in one tap." },
 
     // Configs & Pro Transports (13)
-    { id: "smart", icon: "assets/icons/ic_app_smart.svg", group: "configs", home: true,
+    { id: "smart", icon: "assets/icons/ic_app_smart.svg", group: "configs",
       fa: "آخرین اتصال", en: "Smart Connect",
       descFa: "در داخل برنامه به خاطر می‌سپارد کدام روش روی اینترنت شما جواب داده و با یک لمس همان را وصل می‌کند.",
       descEn: "Remembers your fastest working transport inside the app and reconnects in one tap." },
-    { id: "quick", icon: "assets/icons/ic_app_quick.svg", group: "configs", home: true,
+    { id: "quick", icon: "assets/icons/ic_app_quick.svg", group: "configs",
       fa: "اتصال سریع", en: "Quick Connect",
       descFa: "کوتاه‌ترین مسیر در داخل اپ برای آنلاین شدن فوری بدون نیاز به هیچ تنظیمی.",
       descEn: "Fastest zero-configuration path inside the app to get online." },
@@ -209,7 +243,7 @@
       fa: "رادار زنده", en: "Live Radar",
       descFa: "رادار تاکتیکی ۳۶۰ درجه برای پایش لحظه‌ای ۴۶ سرویس، بازی و هوش مصنوعی در دو حالت «خط مستقیم اپراتور» و «از دل تونل فعال» + کارنامهٔ گرافیکی اشتراک‌گذاری!",
       descEn: "Live 360° tactical radar scanning 46 services, games & AI endpoints on Direct ISP vs Active Tunnel with shareable snapshot cards." },
-    { id: "auto_trigger", glyph: "assets/icons/ic_glyph_autotrigger.svg", tint: "#F59E0B", isNew: true, home: true, group: "tools_connect",
+    { id: "auto_trigger", glyph: "assets/icons/ic_glyph_autotrigger.svg", tint: "#F59E0B", group: "tools_connect",
       fa: "اتصال خودکار", en: "Auto-Trigger",
       descFa: "اتصال خودکار VPN به‌محض باز کردن برنامه‌های منتخب (بدون Accessibility) + سپر خودکار وای‌فای باز و جعلی (Evil-Twin) + اتصال به روتین‌های سامسونگ و MacroDroid!",
       descEn: "Per-app automatic VPN trigger (zero Accessibility needed) + Open/Evil-Twin Wi-Fi Guard + Samsung Modes & Routines / MacroDroid / Tasker automation." },
@@ -295,7 +329,7 @@
       descEn: "In-app binary delta updater (.mmapatch) — up to 93% smaller downloads." },
     { id: "tutorial", glyph: "assets/icons/ic_glyph_book.svg", tint: "#FFA53D", group: "tools_utils",
       fa: "آموزش‌ها", en: "Master Guide",
-      descFa: "راهنمای فارسی قدم‌به‌قدم برای تمام ۶۶ قابلیت و ابزار داخل برنامه.",
+      descFa: "راهنمای فارسی قدم‌به‌قدم برای تمام ۷۷ قابلیت و ابزار داخل برنامه.",
       descEn: "Step-by-step interactive tutorials built right into the app." }
   ];
 
@@ -328,13 +362,14 @@
       stat3Label: "حجم کمتر در آپدیت دلتا",
       stat4Label: "تبلیغ آزاردهنده",
       homeRecLabel: "✨ محبوب‌ترین سرویس‌های داخل اپلیکیشن",
-      seeAllVpns: "مشاهدهٔ همهٔ ۶۶ قابلیت ←",
+      seeAllVpns: "مشاهدهٔ همهٔ ۷۷ قابلیت ←",
       scoutTitle: "رادار هوشمند (MMA Scout)",
       scoutSub: "در داخل برنامه همهٔ روش‌ها را روی خط شما تست می‌کند و سریع‌ترین را معرفی می‌کند",
       studioTitle: "کانفیگ استدیو (پنل ابری رایگان)",
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
+      secHarsh: "🛡️ نسل جدید ضد قطع اینترنت و فیلترینگ شدید (v1.6.4)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -386,13 +421,14 @@
       stat3Label: "Smaller Delta Updates",
       stat4Label: "Ads or Trackers",
       homeRecLabel: "✨ Most Popular Engines Inside the App",
-      seeAllVpns: "Explore all 66+ features →",
+      seeAllVpns: "Explore all 77+ features →",
       scoutTitle: "MMA Scout (In-App Radar)",
       scoutSub: "Tests every built-in transport on your phone's network and finds the fastest one",
       studioTitle: "Config Studio (Free Cloud Panel)",
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
+      secHarsh: "🛡️ Anti-Blackout & Heavy-Censorship Arsenal (v1.6.4)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",
@@ -516,6 +552,7 @@
 
   function renderAllGrids(searchQuery = "") {
     fillGrid("grid-home-recommended", (a) => a.home);
+    fillGrid("grid-vpns-harsh", (a) => a.group === "harsh");
     fillGrid("grid-vpns-free", (a) => a.group === "free_vpns");
     fillGrid("grid-vpns-networks", (a) => a.group === "networks");
     fillGrid("grid-vpns-cloudflare", (a) => a.group === "cloudflare");
@@ -987,8 +1024,8 @@
       const shareData = {
         title: "MMA VPN",
         text: lang === "fa"
-          ? "🛡 اپلیکیشن MMA VPN — بیش از ۶۶ وی‌پی‌ان رایگان، کلودفلر و ابزار ضد تحریم یک‌جا و بدون تبلیغ!"
-          : "🛡 MMA VPN — 66+ Free VPNs, Cloudflare MASQUE/WARP & Anti-Censorship Tools in One Ad-Free App!",
+          ? "🛡 اپلیکیشن MMA VPN — بیش از ۷۷ وی‌پی‌ان رایگان، کلودفلر، موتور ضد قطع اینترنت و ابزار ضد تحریم یک‌جا و بدون تبلیغ!"
+          : "🛡 MMA VPN — 77+ Free VPNs, Cloudflare MASQUE/WARP, Anti-Blackout & Anti-Censorship Tools in One Ad-Free App!",
         url: "https://official-mma.github.io/"
       };
       if (navigator.share) {

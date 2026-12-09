@@ -1,13 +1,13 @@
 # MMA VPN — جعبهٔ ابزار یکپارچه، رایگان و بدون تبلیغ گذر از فیلترینگ و تحریم اندروید
 
-> MMA VPN یک اپلیکیشن رایگان، متن‌باز و ۱۰۰٪ بدون تبلیغ برای اندروید است که بیش از ۶۶ موتور وی‌پی‌ان، تونل‌های کلودفلر، هستهٔ Xray 26، پنل ابری شخصی و ابزارهای تحریم‌شکن گیم را یک‌جا ارائه می‌دهد.
+> MMA VPN یک اپلیکیشن رایگان، متن‌باز و ۱۰۰٪ بدون تبلیغ برای اندروید است که بیش از ۷۷ موتور وی‌پی‌ان، تونل‌های کلودفلر، هستهٔ Xray 26، پنل ابری شخصی و ابزارهای تحریم‌شکن گیم را یک‌جا ارائه می‌دهد.
 
 ## لینک‌های رسمی
 - وب‌سایت رسمی و دانلود مستقیم: https://official-mma.github.io/
 - کانال رسمی تلگرام (دانلود فایل APK + پروکسی روزانه تلگرام): https://t.me/official_mma
-- دانلود نسخهٔ ۶۴ بیتی (پیشنهادی برای گوشی‌های جدید - arm64-v8a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-arm64-v8a-release.apk
-- دانلود نسخهٔ ۳۲ بیتی (گوشی‌های قدیمی‌تر - armeabi-v7a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-armeabi-v7a-release.apk
-- دانلود نسخهٔ همه‌کاره (Universal): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.3/mma-1.6.3-universal-release.apk
+- دانلود نسخهٔ ۶۴ بیتی (پیشنهادی برای گوشی‌های جدید - arm64-v8a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk
+- دانلود نسخهٔ ۳۲ بیتی (گوشی‌های قدیمی‌تر - armeabi-v7a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk
+- دانلود نسخهٔ همه‌کاره (Universal): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk
 
 ## راهنماهای تخصصی
 - [دانلود فیلترشکن قوی، رایگان و بدون تبلیغ اندروید](https://official-mma.github.io/free-vpn-android/)
