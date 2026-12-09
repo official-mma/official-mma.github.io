@@ -1564,6 +1564,9 @@ html[dir="ltr"] .search-icon { right: auto; left: 15px; }
 }
 .release-post-banner {
   width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 714;
+  object-fit: cover;
   border-radius: 16px;
   border: 1px solid rgba(246, 213, 142, 0.28);
   display: block;
