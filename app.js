@@ -2,55 +2,35 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.6.4",
+    version: "v1.6.5",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk",
-      sizeMb: "167 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk",
+      sizeMb: "163 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk",
-      sizeMb: "145 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk",
+      sizeMb: "142 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk",
-      sizeMb: "283 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk",
+      sizeMb: "275 MB"
     }
   };
 
   const APPS = [
-    // v1.6.4 Harsh-Censorship & Blackout Arsenal (8)
+    // v1.6.5 Live-Verified Harsh-Censorship Arsenal (3)
     { id: "xhttp_shield", icon: "assets/icons/ic_app_xhttp_shield.svg", isNew: true, home: true, group: "harsh",
-      fa: "سپر XHTTP", en: "XHTTP Shield",
-      descFa: "رفع قطعی و قفل شدن آپلود پس از ۱۰ پکت روی کلادفلر با چرخش خودکار XMUX، هدرهای واقعی Chrome 155، ECH و لینک نامتقارن.",
-      descEn: "Pre-10-packet XMUX rotation + clean Cloudflare IP + Chrome 155 headers & ECH to defeat active HTTP stream freezing." },
-    { id: "masterdns", icon: "assets/icons/ic_app_masterdns.svg", isNew: true, home: true, group: "harsh",
-      fa: "MasterDNS", en: "MasterDNS",
-      descFa: "تونل اضطراری چندرزولورهٔ بومی (libmasterdns.so) برای انتقال ترافیک از مسیر DNSهای داخلی در شرایط قطع کامل اینترنت بین‌الملل!",
-      descEn: "Native multi-resolver ARQ DNS tunnel (libmasterdns.so) engineered for severe international blackout conditions." },
+      fa: "سپر ۹ پکتی XHTTP", en: "XHTTP 9-Pkt Shield",
+      descFa: "رفع قفل شدن آپلود پس از ۱۰ پکت با چرخش خودکار XMUX، آی‌پی تمیز کلادفلر، کلید ECH بدون SNI و ۱۸ سرور از پیش تست‌شدهٔ آفلاین.",
+      descEn: "Pre-10-packet XMUX rotation + clean Cloudflare IP + Zero-SNI ECH & 18 bundled HTTP 204-verified offline seed servers." },
     { id: "amnezia_wg2", icon: "assets/icons/ic_app_amnezia_wg2.svg", isNew: true, home: true, group: "harsh",
       fa: "AmneziaWG 2", en: "AmneziaWG 2.0",
-      descFa: "ثبت خودکار کلودفلر WARP با پکت فریب ۱۲۰۰ بایتی QUIC v1 پیش از هندشیک WireGuard، چرخش پورت UDP و پشتیبانی از لینک awg://.",
-      descEn: "1200-byte RFC 9000 QUIC v1 Initial decoy before WireGuard handshake + UDP port hopping & zero-setup WARP." },
-    { id: "sudoku", icon: "assets/icons/ic_app_sudoku.svg", isNew: true, group: "harsh",
-      fa: "سودوکو PQ", en: "Sudoku PQ",
-      descFa: "استگانوگرافی بایت‌به‌بایت آنتروپی پایین (ASCII / HTTP-Poll) به‌همراه رمزنگاری پسا-کوانتومی X25519MLKEM768 و REALITY.",
-      descEn: "Low-entropy Sudoku byte steganography + hybrid Post-Quantum X25519MLKEM768 REALITY transport." },
-    { id: "ech_revival", icon: "assets/icons/ic_app_ech_revival.svg", isNew: true, group: "harsh",
-      fa: "احیای ECH", en: "ECH Revival",
-      descFa: "دریافت کلید زندهٔ ECH کلادفلر بدون ارسال هیچ نام دامنه‌ای (Zero-SNI) و حل امن DNS-over-QUIC روی پورت ۸۵۳.",
-      descEn: "Zero-SNI IP-SAN live Cloudflare ECH key bootstrap + encrypted DNS-over-QUIC (DoQ) resolver." },
-    { id: "xdns", icon: "assets/icons/ic_app_xdns.svg", isNew: true, group: "harsh",
-      fa: "تونل XDNS", en: "XDNS Tunnel",
-      descFa: "تونل DNS کاملاً توکار داخل هستهٔ Xray 26 روی رکوردهای TXT و AAAA با mKCP بهینه‌شده و چند رزولور موازی.",
-      descEn: "Built-in Xray 26 mKCP + finalmask xdns tunnel over EDNS0 TXT/AAAA records with parallel resolvers." },
-    { id: "trusttunnel", icon: "assets/icons/ic_app_trusttunnel.svg", isNew: true, group: "harsh",
-      fa: "TrustTunnel", en: "TrustTunnel",
-      descFa: "تونل وب کاملاً هم‌شکل ترافیک عادی HTTPS/2 و HTTP/3 با اثرانگشت Chrome 155 و پشتیبانی از لینک‌های tt:// و TOML.",
-      descEn: "Probe-resistant HTTPS/2 & HTTP/3 web tunnel with Chrome 155 uTLS fingerprint, tt:// deep-link & TOML support." },
-    { id: "xdrive", icon: "assets/icons/ic_app_xdrive.svg", isNew: true, group: "harsh",
-      fa: "تونل ابری XDRIVE", en: "XDRIVE Cloud",
-      descFa: "انتقال پنهان سگمنت‌های رمزنگاری‌شدهٔ VLESS روی بستر Google Drive و S3/R2 بدون تماس مستقیم با آی‌پی سرور اصلی.",
-      descEn: "Covert Post-Quantum VLESS tunnel carried over Google Drive & S3/R2 APIs when datacenter IPs are blocked." },
+      descFa: "پکت فریب ۱۲۰۰ بایتی استاندارد QUIC v1 پیش از هندشیک WireGuard، پرش پورت UDP، ثبت‌نام استتاری WARP و ۱۸ سرور تست‌شدهٔ آفلاین.",
+      descEn: "1200-byte RFC 9000 QUIC v1 Initial decoy + UDP port hopping, camouflaged WARP registration & 18 verified seed servers." },
+    { id: "sudoku", icon: "assets/icons/ic_app_sudoku.svg", isNew: true, home: true, group: "harsh",
+      fa: "سودوکو و PQ", en: "Sudoku & PQ",
+      descFa: "ارتقای کوانتومی REALITY با اثرانگشت Chrome 155، برش رکورد بزرگ هندشیک، ماسک آنتروپی سودوکو و ۲۰ سرور تست‌شدهٔ آفلاین.",
+      descEn: "Post-Quantum REALITY (Chrome 155) with oversized ClientHello slicing, Sudoku wire mask & 20 verified seed servers." },
 
     // Free & Browser VPNs (9)
     { id: "touchvpn", icon: "assets/icons/ic_app_touchvpn.svg", group: "free_vpns",
@@ -369,7 +349,7 @@
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
-      secHarsh: "🛡️ نسل جدید ضد قطع اینترنت و فیلترینگ شدید (v1.6.4)",
+      secHarsh: "🛡️ ۳ موتور تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین (v1.6.5)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -428,7 +408,7 @@
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
-      secHarsh: "🛡️ Anti-Blackout & Heavy-Censorship Arsenal (v1.6.4)",
+      secHarsh: "🛡️ 3 Live-Verified Heavy-Censorship Engines + 56 Seeds (v1.6.5)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",

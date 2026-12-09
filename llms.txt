@@ -5,9 +5,9 @@
 ## لینک‌های رسمی
 - وب‌سایت رسمی و دانلود مستقیم: https://official-mma.github.io/
 - کانال رسمی تلگرام (دانلود فایل APK + پروکسی روزانه تلگرام): https://t.me/official_mma
-- دانلود نسخهٔ ۶۴ بیتی (پیشنهادی برای گوشی‌های جدید - arm64-v8a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk
-- دانلود نسخهٔ ۳۲ بیتی (گوشی‌های قدیمی‌تر - armeabi-v7a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk
-- دانلود نسخهٔ همه‌کاره (Universal): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk
+- دانلود نسخهٔ ۶۴ بیتی (پیشنهادی برای گوشی‌های جدید - arm64-v8a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk
+- دانلود نسخهٔ ۳۲ بیتی (گوشی‌های قدیمی‌تر - armeabi-v7a): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk
+- دانلود نسخهٔ همه‌کاره (Universal): https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk
 
 ## راهنماهای تخصصی
 - [دانلود فیلترشکن قوی، رایگان و بدون تبلیغ اندروید](https://official-mma.github.io/free-vpn-android/)
