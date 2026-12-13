@@ -2,23 +2,23 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.6.7",
+    version: "v1.6.8",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.7/mma-1.6.7-arm64-v8a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.8/mma-1.6.8-arm64-v8a-release.apk",
       sizeMb: "163 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.7/mma-1.6.7-armeabi-v7a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.8/mma-1.6.8-armeabi-v7a-release.apk",
       sizeMb: "142 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.7/mma-1.6.7-universal-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.8/mma-1.6.8-universal-release.apk",
       sizeMb: "275 MB"
     }
   };
 
   const APPS = [
-    // v1.6.7 Live-Verified Harsh-Censorship Arsenal (3)
+    // v1.6.8 Live-Verified Harsh-Censorship Arsenal (3)
     { id: "xhttp_shield", icon: "assets/icons/ic_app_xhttp_shield.svg", isNew: true, home: true, group: "harsh",
       fa: "سپر ۹ پکتی XHTTP", en: "XHTTP 9-Pkt Shield",
       descFa: "رفع قفل شدن آپلود پس از ۱۰ پکت با چرخش خودکار XMUX، آی‌پی تمیز کلادفلر، کلید ECH بدون SNI و ۱۸ سرور از پیش تست‌شدهٔ آفلاین.",
@@ -349,7 +349,7 @@
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
-      secHarsh: "🛡️ ۳ موتور تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین (v1.6.7)",
+      secHarsh: "🛡️ ۳ موتور تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین (v1.6.8)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -408,7 +408,7 @@
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
-      secHarsh: "🛡️ 3 Live-Verified Heavy-Censorship Engines + 56 Seeds (v1.6.7)",
+      secHarsh: "🛡️ 3 Live-Verified Heavy-Censorship Engines + 56 Seeds (v1.6.8)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",
@@ -455,7 +455,7 @@
     try {
       let data = null;
       try {
-        const localResp = await fetch("data/release.json?v=1.6.7", { cache: "no-cache" });
+        const localResp = await fetch("data/release.json?v=1.6.8", { cache: "no-cache" });
         if (localResp.ok) data = await localResp.json();
       } catch (_) {}
       try {
