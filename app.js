@@ -2,23 +2,27 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.6.9",
+    version: "v1.7.0",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.9/mma-1.6.9-arm64-v8a-release.apk",
-      sizeMb: "163 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-arm64-v8a-release.apk",
+      sizeMb: "167 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.9/mma-1.6.9-armeabi-v7a-release.apk",
-      sizeMb: "142 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-armeabi-v7a-release.apk",
+      sizeMb: "146 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.9/mma-1.6.9-universal-release.apk",
-      sizeMb: "275 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-universal-release.apk",
+      sizeMb: "283 MB"
     }
   };
 
   const APPS = [
-    // v1.6.9 Live-Verified Harsh-Censorship Arsenal (3)
+    // v1.7.0 Live-Verified Harsh-Censorship & Wartime Arsenal (4)
+    { id: "wartime_shield", icon: "assets/icons/ic_app_wartime_shield.svg", isNew: true, home: true, group: "harsh",
+      fa: "شرایط جنگی و DNS", en: "Wartime & DNS Shield",
+      descFa: "پلکان ۳ لایه ویژهٔ اینترانت ملی و قطعی ۹۹٪: هستهٔ بومی تانل DNS (Soar، VayDNS، DNSTT، SlipNet)، اسکنر بدون‌پینگ DNS ایران، وایت‌لیست بدون QUIC و Conduit.",
+      descEn: "3-layer blackout cascade: native multipath DNS tunnel core (Soar, VayDNS, DNSTT, SlipNet), pingless Iran resolver scanner, QUIC-free TLS-fragmented pool & Conduit." },
     { id: "xhttp_shield", icon: "assets/icons/ic_app_xhttp_shield.svg", isNew: true, home: true, group: "harsh",
       fa: "سپر ۹ پکتی XHTTP", en: "XHTTP 9-Pkt Shield",
       descFa: "رفع قفل شدن آپلود پس از ۱۰ پکت با چرخش خودکار XMUX، آی‌پی تمیز کلادفلر، کلید ECH بدون SNI و ۱۸ سرور از پیش تست‌شدهٔ آفلاین.",
@@ -349,7 +353,7 @@
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
-      secHarsh: "🛡️ ۳ موتور تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین (v1.6.9)",
+      secHarsh: "🛡️ ۴ موتور شرایط جنگی و ضد فیلترینگ شدید + تانل DNS (v1.7.0)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -408,7 +412,7 @@
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
-      secHarsh: "🛡️ 3 Live-Verified Heavy-Censorship Engines + 56 Seeds (v1.6.9)",
+      secHarsh: "🛡️ 4 Wartime & Heavy-Censorship Engines + Native DNS Tunnel (v1.7.0)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",
@@ -455,7 +459,7 @@
     try {
       let data = null;
       try {
-        const localResp = await fetch("data/release.json?v=1.6.9", { cache: "no-cache" });
+        const localResp = await fetch("data/release.json?v=1.7.0", { cache: "no-cache" });
         if (localResp.ok) data = await localResp.json();
       } catch (_) {}
       try {
