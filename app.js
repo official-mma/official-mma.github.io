@@ -2,23 +2,43 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.7.0",
+    version: "v1.7.1",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-arm64-v8a-release.apk",
-      sizeMb: "167 MB"
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-arm64-v8a-release.apk",
+      sizeMb: "168 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-armeabi-v7a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-armeabi-v7a-release.apk",
       sizeMb: "146 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.0/mma-1.7.0-universal-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-universal-release.apk",
       sizeMb: "283 MB"
     }
   };
 
   const APPS = [
-    // v1.7.0 Live-Verified Harsh-Censorship & Wartime Arsenal (4)
+    // v1.7.1 Live-Verified Harsh-Censorship, NIN Breach & Wartime Arsenal (9)
+    { id: "nin_breach", icon: "assets/icons/ic_app_nin_breach.svg", isNew: true, home: true, group: "harsh",
+      fa: "شکاف نت ملی", en: "NIN Breach",
+      descFa: "موتور یک‌لمسی ۵ لایه ویژهٔ نت ملی: شکار زندهٔ آی‌پی‌های سفید هوش مصنوعی و دانشگاهی، استخراج مستقیم کلید ECH از DNS داخلی ایران، تانل DNS و Conduit.",
+      descEn: "Zero-config 5-stage NIN cascade: live whitelisted AI/academic VIP harvester, domestic Type-65 ECH key extraction via Iran DNS, multi-resolver DNS tunnel & Conduit." },
+    { id: "sub10_pulse", icon: "assets/icons/ic_app_sub10_pulse.svg", isNew: true, group: "harsh",
+      fa: "ضربان ضد ۱۰پکت", en: "Sub-10 Pulse",
+      descFa: "چرخش خودکار سوکت‌های زودگذر زیر سقف ۱۰ پکت فایروال (۱ تا ۲ درخواست ۳.۸ کیلوبایتی در هر زیرسوکت) همراه با ECH بومی.",
+      descEn: "Ephemeral sub-10-packet socket rotation (1–2 × 3.8 KB bursts across 12–20 sub-sockets) with domestic ECH." },
+    { id: "split_plane", icon: "assets/icons/ic_app_split_plane.svg", isNew: true, group: "harsh",
+      fa: "تانل دوقطبی", en: "Split-Plane",
+      descFa: "تفکیک کامل مسیر آپلود استتاری (لبهٔ ۱ یا تانل DNS) از مسیر دانلود مستقیم پرسرعت (downloadSettings روی لبهٔ ۲).",
+      descEn: "Asymmetric XHTTP split-plane: decouples stealth uplink (VIP #1 or DNS tunnel) from direct high-speed downlink (VIP #2)." },
+    { id: "webrtc_call", icon: "assets/icons/ic_app_webrtc_call.svg", isNew: true, group: "harsh",
+      fa: "پل تماس WebRTC", en: "WebRTC Call",
+      descFa: "اسکن زندهٔ پورت‌های باز تماس صوتی/تصویری UDP STUN/ICE و تانل رسانهٔ چندهمتایی WebRTC DTLS/SCTP.",
+      descEn: "Live RFC 5389 UDP STUN port scanner + multi-peer WebRTC DTLS/SCTP media tunnel disguised as encrypted VoIP." },
+    { id: "quic_step", icon: "assets/icons/ic_app_quic_step.svg", isNew: true, group: "harsh",
+      fa: "جهش QUICstep", en: "QUICstep",
+      descFa: "هدر دوپکتی استاندارد QUICv2 همراه با مهاجرت خودکار پورت محلی UDP هر ۶ تا ۱۲ ثانیه و پشتیبان خودکار ECH.",
+      descEn: "Split-Initial RFC 9369 QUICv2 frames + 6–12s ephemeral UDP port migration with automatic ECH fallback." },
     { id: "wartime_shield", icon: "assets/icons/ic_app_wartime_shield.svg", isNew: true, home: true, group: "harsh",
       fa: "شرایط جنگی و DNS", en: "Wartime & DNS Shield",
       descFa: "پلکان ۳ لایه ویژهٔ اینترانت ملی و قطعی ۹۹٪: هستهٔ بومی تانل DNS (Soar، VayDNS، DNSTT، SlipNet)، اسکنر بدون‌پینگ DNS ایران، وایت‌لیست بدون QUIC و Conduit.",
@@ -346,14 +366,14 @@
       stat3Label: "حجم کمتر در آپدیت دلتا",
       stat4Label: "تبلیغ آزاردهنده",
       homeRecLabel: "✨ محبوب‌ترین سرویس‌های داخل اپلیکیشن",
-      seeAllVpns: "مشاهدهٔ همهٔ ۷۷ قابلیت ←",
+      seeAllVpns: "مشاهدهٔ همهٔ ۸۲ قابلیت ←",
       scoutTitle: "رادار هوشمند (MMA Scout)",
       scoutSub: "در داخل برنامه همهٔ روش‌ها را روی خط شما تست می‌کند و سریع‌ترین را معرفی می‌کند",
       studioTitle: "کانفیگ استدیو (پنل ابری رایگان)",
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
-      secHarsh: "🛡️ ۴ موتور شرایط جنگی و ضد فیلترینگ شدید + تانل DNS (v1.7.0)",
+      secHarsh: "🛡️ ۹ موتور شرایط جنگی، شکاف نت ملی و ضد فیلترینگ شدید (v1.7.1)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -405,14 +425,14 @@
       stat3Label: "Smaller Delta Updates",
       stat4Label: "Ads or Trackers",
       homeRecLabel: "✨ Most Popular Engines Inside the App",
-      seeAllVpns: "Explore all 77+ features →",
+      seeAllVpns: "Explore all 82+ features →",
       scoutTitle: "MMA Scout (In-App Radar)",
       scoutSub: "Tests every built-in transport on your phone's network and finds the fastest one",
       studioTitle: "Config Studio (Free Cloud Panel)",
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
-      secHarsh: "🛡️ 4 Wartime & Heavy-Censorship Engines + Native DNS Tunnel (v1.7.0)",
+      secHarsh: "🛡️ 9 Wartime, NIN Breach & Heavy-Censorship Engines (v1.7.1)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",
@@ -459,7 +479,7 @@
     try {
       let data = null;
       try {
-        const localResp = await fetch("data/release.json?v=1.7.0", { cache: "no-cache" });
+        const localResp = await fetch("data/release.json?v=1.7.1", { cache: "no-cache" });
         if (localResp.ok) data = await localResp.json();
       } catch (_) {}
       try {
@@ -1016,7 +1036,7 @@
         title: "MMA VPN",
         text: lang === "fa"
           ? "🛡 اپلیکیشن MMA VPN — بیش از ۷۷ وی‌پی‌ان رایگان، کلودفلر، موتور ضد قطع اینترنت و ابزار ضد تحریم یک‌جا و بدون تبلیغ!"
-          : "🛡 MMA VPN — 77+ Free VPNs, Cloudflare MASQUE/WARP, Anti-Blackout & Anti-Censorship Tools in One Ad-Free App!",
+          : "🛡 MMA VPN — 82+ Free VPNs, Cloudflare MASQUE/WARP, Anti-Blackout & Anti-Censorship Tools in One Ad-Free App!",
         url: "https://official-mma.github.io/"
       };
       if (navigator.share) {
