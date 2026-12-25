@@ -11,3 +11,4 @@ https://official-mma.github.io/gaming-dns-iran/
 https://official-mma.github.io/telegram-proxy-cloudflare/
 https://official-mma.github.io/share-vpn-hotspot-ps5-pc/
 https://official-mma.github.io/cloudflare-warp-v2ray-panel/
+https://official-mma.github.io/rescue/

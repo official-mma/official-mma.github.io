@@ -1,26 +1,26 @@
 {
-  "tag_name": "v1.7.4",
-  "version": "1.7.4",
-  "version_code": 39,
-  "smart_patch_mb": "15.3 MB",
+  "tag_name": "v1.7.5",
+  "version": "1.7.5",
+  "version_code": 40,
+  "smart_patch_mb": "16.2 MB",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "name": "mma-1.7.4-arm64-v8a-release.apk",
-      "size": 175630558,
-      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-arm64-v8a-release.apk"
+      "name": "mma-1.7.5-arm64-v8a-release.apk",
+      "size": 175766295,
+      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-arm64-v8a-release.apk"
     },
     {
       "abi": "armeabi-v7a",
-      "name": "mma-1.7.4-armeabi-v7a-release.apk",
-      "size": 152904763,
-      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-armeabi-v7a-release.apk"
+      "name": "mma-1.7.5-armeabi-v7a-release.apk",
+      "size": 153039224,
+      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-armeabi-v7a-release.apk"
     },
     {
       "abi": "universal",
-      "name": "mma-1.7.4-universal-release.apk",
-      "size": 296927285,
-      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-universal-release.apk"
+      "name": "mma-1.7.5-universal-release.apk",
+      "size": 297069914,
+      "browser_download_url": "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-universal-release.apk"
     }
   ]
 }

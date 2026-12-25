@@ -2,23 +2,23 @@
   "use strict";
 
   const RELEASE_FALLBACK = {
-    version: "v1.7.4",
+    version: "v1.7.5",
     arm64: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-arm64-v8a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-arm64-v8a-release.apk",
       sizeMb: "168 MB"
     },
     v7a: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-armeabi-v7a-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-armeabi-v7a-release.apk",
       sizeMb: "146 MB"
     },
     universal: {
-      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-universal-release.apk",
+      url: "https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-universal-release.apk",
       sizeMb: "283 MB"
     }
   };
 
   const APPS = [
-    // v1.7.4 Live-Verified Harsh-Censorship, NIN Breach & Wartime Arsenal (9)
+    // v1.7.5 Live-Verified Harsh-Censorship, NIN Breach & Wartime Arsenal (9)
     { id: "nin_breach", icon: "assets/icons/ic_app_nin_breach.svg", isNew: true, home: true, group: "harsh",
       fa: "شکاف نت ملی", en: "NIN Breach",
       descFa: "موتور یک‌لمسی ۵ لایه ویژهٔ نت ملی: شکار زندهٔ آی‌پی‌های سفید هوش مصنوعی و دانشگاهی، استخراج مستقیم کلید ECH از DNS داخلی ایران، تانل DNS و Conduit.",
@@ -359,7 +359,7 @@
       abiV7aSub: "۳۲ بیتی · سبک",
       abiUniTitle: "🧩 نسخهٔ همه‌کاره",
       abiUniSub: "سازگار با همهٔ گوشی‌ها",
-      tgBtn: "✈️ دریافت فایل از کانال @official_mma",
+      tgBtn: "✈️ لینک دانلود در کانال @official_mma",
       shareBtn: "📤 معرفی به دوستان",
       stat1Label: "برنامه و موتور داخلی",
       stat2Label: "وی‌پی‌ان رایگان بدون سرور",
@@ -373,7 +373,7 @@
       studioSub: "ساخت پنل شخصی روی Cloudflare Workers از داخل اپ با خروجی UDP و لینک ساب",
       vpnsHeadTitle: "وی‌پی‌ان‌های داخل برنامه",
       vpnsHeadSub: "آشنایی با تمام سرویس‌ها و موتورهایی که پس از نصب اپ در اختیار دارید (روی هر آیکون بزنید)",
-      secHarsh: "🛡️ ۹ موتور شرایط جنگی، شکاف نت ملی و ضد فیلترینگ شدید (v1.7.4)",
+      secHarsh: "🛡️ ۹ موتور شرایط جنگی، شکاف نت ملی و ضد فیلترینگ شدید (v1.7.5)",
       secFreeVpns: "🆓 VPNهای رایگان و مرورگری (بدون نیاز به سرور)",
       secNetworks: "🌍 شبکه‌های مستقل ضد فیلتر جهانی",
       secCloudflare: "☁️ خانوادهٔ کلودفلر (MASQUE · WARP · WireGuard)",
@@ -418,7 +418,7 @@
       abiV7aSub: "armeabi-v7a · 32-bit",
       abiUniTitle: "🧩 Universal APK",
       abiUniSub: "Works on all devices",
-      tgBtn: "✈️ Get APK on Telegram @official_mma",
+      tgBtn: "✈️ Download links on Telegram @official_mma",
       shareBtn: "📤 Share Website",
       stat1Label: "Built-in Engines & Tools",
       stat2Label: "Zero-Setup Free VPNs",
@@ -432,7 +432,7 @@
       studioSub: "Deploy your own Cloudflare Workers proxy panel with UDP from inside the app",
       vpnsHeadTitle: "Built-in VPNs",
       vpnsHeadSub: "Explore every network and protocol included in the Android app (tap any icon)",
-      secHarsh: "🛡️ 9 Wartime, NIN Breach & Heavy-Censorship Engines (v1.7.4)",
+      secHarsh: "🛡️ 9 Wartime, NIN Breach & Heavy-Censorship Engines (v1.7.5)",
       secFreeVpns: "🆓 Free & Browser VPNs (Zero Server Needed)",
       secNetworks: "🌍 Global Censorship-Resistant Networks",
       secCloudflare: "☁️ Cloudflare Edge Stack (MASQUE · WARP · WireGuard)",
@@ -479,7 +479,7 @@
     try {
       let data = null;
       try {
-        const localResp = await fetch("data/release.json?v=1.7.4", { cache: "no-cache" });
+        const localResp = await fetch("data/release.json?v=1.7.5", { cache: "no-cache" });
         if (localResp.ok) data = await localResp.json();
       } catch (_) {}
       try {
